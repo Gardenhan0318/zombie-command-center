@@ -1,0 +1,51 @@
+﻿resource_id,resource_type,region_id,total_amount,available_amount,expected_needed_amount
+1,Medical Staff,1,70,70,10
+2,Bed,1,227,195,13
+3,Medicine,1,1858,1749,156
+4,Vaccine,1,4415,4380,200
+5,PPE,1,3147,1168,200
+6,Medical Staff,2,65,15,9
+7,Bed,2,184,179,14
+8,Medicine,2,2956,1332,105
+9,Vaccine,2,3095,2502,200
+10,PPE,2,1882,685,203
+11,Medical Staff,3,110,91,5
+12,Bed,3,374,185,10
+13,Medicine,3,1837,1045,151
+14,Vaccine,3,3996,3509,200
+15,PPE,3,814,309,300
+16,Medical Staff,4,195,89,7
+17,Bed,4,435,284,10
+18,Medicine,4,2999,1285,100
+19,Vaccine,4,2228,242,204
+20,PPE,4,1674,659,200
+21,Medical Staff,5,34,32,5
+22,Bed,5,86,20,14
+23,Medicine,5,3081,1766,120
+24,Vaccine,5,883,633,200
+25,PPE,5,5475,1668,215
+26,Medical Staff,6,54,24,5
+27,Bed,6,358,112,14
+28,Medicine,6,2848,2267,100
+29,Vaccine,6,1848,508,200
+30,PPE,6,3117,973,200
+31,Medical Staff,7,218,63,7
+32,Bed,7,274,81,14
+33,Medicine,7,3387,513,100
+34,Vaccine,7,1486,1388,200
+35,PPE,7,1325,1202,200
+36,Medical Staff,8,154,67,9
+37,Bed,8,90,76,18
+38,Medicine,8,1914,1164,108
+39,Vaccine,8,4473,1760,200
+40,PPE,8,1391,255,200
+41,Medical Staff,9,165,91,6
+42,Bed,9,186,17,18
+43,Medicine,9,3381,378,100
+44,Vaccine,9,3026,903,200
+45,PPE,9,4584,1358,200
+46,Medical Staff,10,141,86,5
+47,Bed,10,115,21,10
+48,Medicine,10,3481,1960,100
+49,Vaccine,10,4061,3232,200
+50,PPE,10,800,551,200

@@ -1,0 +1,6 @@
+﻿pathogen_id,pathogen_name,virus_type,transmission_type,transmission_power,fatality_rate,mutation_risk,has_treatment,has_vaccine
+1,ZV-RNA01,RNA,Airborne,88,21,82,Y,Y
+2,ZV-DNA02,DNA,Contact,54,36,28,Y,N
+3,ZV-MUTANT03,Mutant RNA,Airborne,95,31,91,N,N
+4,ZV-BLOOD04,RNA,Blood,46,62,40,Y,N
+5,ZV-CONTACT05,Variant,Contact,67,18,57,Y,Y
